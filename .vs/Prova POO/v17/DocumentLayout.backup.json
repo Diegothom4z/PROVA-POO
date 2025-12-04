@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\clientepj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\clientepj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\clientepf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\clientepf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\ordemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\ordemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|c:\\users\\2024202060012\\source\\repos\\prova poo\\prova poo\\classes\\veiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93646C7B-510C-48C0-B60E-DF1456E40D87}|Prova POO\\Prova POO.csproj|solutionrelative:prova poo\\classes\\veiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ItemServico.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\ItemServico.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\ItemServico.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\ItemServico.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\ItemServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:41:09.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\Cliente.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\Cliente.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\Cliente.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:29.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Program.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Program.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Program.cs",
+              "RelativeToolTip": "Prova POO\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:00:04.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientePF.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\ClientePF.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\ClientePF.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\ClientePF.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\ClientePF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:28:45.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientePJ.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\ClientePJ.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\ClientePJ.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\ClientePJ.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\ClientePJ.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:31:26.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdemServico.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\OrdemServico.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\OrdemServico.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\OrdemServico.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\OrdemServico.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:51:41.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\Servico.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\Servico.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\Servico.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\Servico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:44:40.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Veiculos.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\Veiculos.cs",
+              "RelativeDocumentMoniker": "Prova POO\\Classes\\Veiculos.cs",
+              "ToolTip": "C:\\Users\\2024202060012\\source\\repos\\Prova POO\\Prova POO\\Classes\\Veiculos.cs",
+              "RelativeToolTip": "Prova POO\\Classes\\Veiculos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:35:07.587Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
